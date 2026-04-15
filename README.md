@@ -278,11 +278,6 @@ You can choose a license depending on how you want others to use the code. A goo
 
 ## Author
 
-Add your name and GitHub profile here.
+Author Name: Juanid Zaman
+Github: https://github.com/JunaidZaman03
 
-Example:
-
-```text
-Author: Your Name
-GitHub: https://github.com/your-username
-```
