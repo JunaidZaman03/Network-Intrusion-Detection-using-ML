@@ -1,35 +1,73 @@
+# -----------------------------
 # Python
+# -----------------------------
 __pycache__/
 *.py[cod]
 *.pyo
 *.pyd
 *.so
 
+# Build / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Type checker / linter caches
+.mypy_cache/
+.ruff_cache/
+
+# -----------------------------
 # Virtual environments
+# -----------------------------
 .venv/
 venv/
 env/
+conda/
+.conda/
 
+# -----------------------------
 # Jupyter
+# -----------------------------
 .ipynb_checkpoints/
 
+# -----------------------------
 # macOS
+# -----------------------------
 .DS_Store
 
+# -----------------------------
 # VS Code
+# -----------------------------
 .vscode/
 
+# -----------------------------
 # Generated project outputs
+# -----------------------------
 results/
 attacks/
 feaure_pics/
 
+# -----------------------------
 # Large datasets
+# -----------------------------
 CSVs/
 all_data.csv
 
-# Logs
+# -----------------------------
+# Logs / temp files
+# -----------------------------
 *.log
+*.tmp
 
+# -----------------------------
+# Reports / temporary Word files
+# -----------------------------
 Project Report.docx
 ~$*.docx
