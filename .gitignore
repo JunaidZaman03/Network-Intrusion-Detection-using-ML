@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Generated project outputs
+results/
+attacks/
+feaure_pics/
+
+# Large datasets
+CSVs/
+all_data.csv
+
+# Logs
+*.log
